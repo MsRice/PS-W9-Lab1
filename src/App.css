@@ -1,0 +1,146 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+.alert-box__wrapper{
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.alert-box{
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  flex-direction: column;
+
+}
+
+.x-btn{
+  background-color: transparent;
+  color: grey;
+  border: none;
+  height: 10px;
+  padding: 16px;
+}
+
+.success{
+  color: #008264;
+  background-color:#DBFCE7;
+  border-left:8px solid #00C951;
+}
+.error{
+  color: #820000;            
+  background-color: #FCE7E7;  
+  border-left: 8px solid #C90000; 
+
+}
+.warning{
+  color: #827A00;               
+  background-color: #FCF9DB;    
+  border-left: 8px solid #C9C100; 
+
+}
+.info{
+  color: #005082;               
+  background-color: #DBEFFE;    
+  border-left: 8px solid #0094FF; 
+
+}
+
+.user__card--wrapper{
+  border-radius: 15px;
+  height: 200px;
+  width: 400px;
+  background-color: #f1f1f1;
+  color: black;
+  display: flex;
+  flex-direction: column;  
+  margin: 50px;
+}
+
+.user__card--info{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 144px;
+}
+.user__card--img{
+  height: 50px;
+  width: 50px;
+}
+
+.user__card--btn{
+  border-radius: 5px ;
+  margin: 0 30px 20px;
+  height: 35px;
+  background-color: #2B7FFF;
+  border: none;
+}
+
+.product__card--wrapper{
+  width: 80%;
+  border-radius: 14px;
+  height: 700px;
+  position: relative;
+  overflow: hidden;
+}
+.product__card--info{
+  border-radius: 0 0 15px 15px;
+  background-color: #f1f1f1;
+  height: 50%;
+  width: 100%;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  position: absolute;
+}
+.card--info{
+
+  border: 2px solid #2B7FFF;
+}
+.card--title{
+  color: black;
+
+}
+.card--desc{
+  color: black;
+  font-weight: 00;
+}
+.card--sub-title{
+  color: #157EFD;
+
+}
+.card__status-true{
+  color: rgb(64, 224, 141);
+
+}
+.card__status-false{
+  color: rgb(224, 88, 64);
+
+}
+.product__card--img{
+  border-radius: 14px;
+  width: 130%;
+  height:150%;
+  top: -35%;
+  left: -10%;
+  position: absolute;
+
+}
+.product__card--btn{
+  border-radius: 5px ;
+  width: 98%;
+  font-size: 1.2rem;
+  height: 20%;
+
+  background-color: #2B7FFF;
+  border: none;
+}
